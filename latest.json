@@ -1,12 +1,12 @@
 {
-  "versionCode": 2,
-  "versionName": "0.0.2.beta",
-  "releaseNotes": "1. 优化练声与音域测定轻声收音灵敏度：调整 ZCR 声压前置门槛（-44 dBFS）与人声阈值（0.28），启用开启/保持双迟滞能量与置信度门控并锁定底噪基线，改善轻声哼鸣、气声起音与唇颤音难以触发的问题。\n2. 修复练声界面与跟唱进度发顿：保持 86fps 后台 DSP/状态机全速结算的同时将 Compose UI 轨迹刷新节流至 ~35fps（离散状态零延迟直出），缩短跳音防抖延迟与示范音尾部回声冷却（150ms），并新增 6 帧唇颤微断豁免。\n3. 集成工作区当前节拍器、界面优化及单元测试回归验证。",
-  "publishedAt": "2026-11-14",
-  "apkUrl": "https://github.com/li-songbai/guitar-home-releases/releases/download/v0.0.2.beta/guitar-home-v0.0.2.beta-arm64-release.apk",
+  "versionCode": 5,
+  "versionName": "1.2.2",
+  "releaseNotes": "- Install Android SDK tools explicitly in release CI\n- Use a new standalone APK release signature\n- Release 1.2.2: integrate in-app updates and prepare signing rotation\n- fix(ui,docs): 修复 CagedFretboardCanvas 作用域编译报错并刷新 UI 预览图与 UI_SCREENS.md\n- feat(ui,chord,domain,tuner,vocal,metronome,docs): 优化全模块UI交互手势与热区，和弦字典升级无弹窗内嵌展台与按选调级数分类\n- fix(audio,vocal): 补全停采滤波器与底噪基线复位、消除会话轨迹冗余拷贝\n- fix(update,audio,tuner,vocal,chord): 修复协程取消吞没、波形跨线程共享及练声/CAGED边界状态问题\n- perf(audio,onnx,vocal,chord,room,build): 全面落地并发零GC优化、状态机/乐理修正、Room v2瘦身及R8安全构建\n- feat(ui,audio,tuner,vocal,metronome,chord,docs): 深度优化全模块视觉效果、暗色对比度与横竖屏自适应布局\n- docs(ui): 补齐16张二级弹窗与全部主页面最新Compose Preview截图并同步UI_SCREENS文档\n- feat(release,architecture,ui,docs): 发布0.0.2.beta并重构模块拆分、横竖屏与二级弹窗适配\n- feat(vocal,tuner,dsp,docs): 重构人声音域与每日练声及降噪管线、优化调音器瞬态遮蔽、刷新预览并对齐清理项目文档\n- feat(chord,caged,vocal,ui): 补全小调体系与右手弹法及多指法、修正CAGED/变调夹乐理算法并升级UI主题架构\n- feat(ui): 优化调音器、节拍器与声乐模块UI视觉层级并收敛文件行数至450行内\n- refactor(architecture): 补全节拍器仓储、纯化ViewModel与DI容器、拆分解耦唱盘渲染与波形合成\n- refactor(architecture): 引入状态机、责任链管线、领域滤波下沉与配置仓储模式\n\n本版启用新的签名。已安装旧版的用户须先卸载旧版再安装，卸载可能清除本地收藏与音域档案。支持 Android 8.0 及以上的 ARM64 设备。",
+  "publishedAt": "2026-12-01",
+  "apkUrl": "https://github.com/li-songbai/guitar-home-releases/releases/download/v1.2.2/guitar-home-v1.2.2-arm64-release.apk",
   "mirrorUrls": [],
-  "releasePageUrl": "https://github.com/li-songbai/guitar-home-releases/releases/tag/v0.0.2.beta",
-  "sha256": "83b56d94e340c8c32efd87602b573e0242e72bb23cafbab803ccf1ae0cd70fd8",
-  "fileSizeBytes": 34987317,
+  "releasePageUrl": "https://github.com/li-songbai/guitar-home-releases/releases/tag/v1.2.2",
+  "sha256": "300f17f82062e6cfc231e970d9b576b4c0bf52d528723c74f6b9450489df52fe",
+  "fileSizeBytes": 24964413,
   "forceUpdate": false
 }
