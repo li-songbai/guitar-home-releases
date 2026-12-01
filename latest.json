@@ -1,13 +1,13 @@
 {
-  "versionCode": 6,
+  "versionCode": 7,
   "reinstallBeforeVersionCode": 5,
-  "versionName": "1.2.3",
-  "releaseNotes": "从旧签名版本（版本代码低于 5）升级时，需要先卸载旧版再安装。卸载可能清除本地收藏与音域档案。\n\n- 发布 1.2.3，优化练琴布局、权限和更新流程",
+  "versionName": "1.2.4",
+  "releaseNotes": "从旧签名版本（版本代码低于 5）升级时，需要先卸载旧版再安装。卸载可能清除本地收藏与音域档案。\n\n- 发布 1.2.4，优化弱声识别和练琴反馈",
   "publishedAt": "2026-12-01",
-  "apkUrl": "https://github.com/li-songbai/guitar-home-releases/releases/download/v1.2.3/guitar-home-v1.2.3-arm64-release.apk",
+  "apkUrl": "https://github.com/li-songbai/guitar-home-releases/releases/download/v1.2.4/guitar-home-v1.2.4-arm64-release.apk",
   "mirrorUrls": [],
-  "releasePageUrl": "https://github.com/li-songbai/guitar-home-releases/releases/tag/v1.2.3",
-  "sha256": "726f4b58cc57407b0dd6ec6fdb22a77888a307f8168f132bb95f9aedcf01669f",
-  "fileSizeBytes": 24980802,
+  "releasePageUrl": "https://github.com/li-songbai/guitar-home-releases/releases/tag/v1.2.4",
+  "sha256": "71a9488f1b7e4805c4821dc1ffbb8c25ea5c694f736fbfa6c9dc47b77bb9da4c",
+  "fileSizeBytes": 24980798,
   "forceUpdate": false
 }
