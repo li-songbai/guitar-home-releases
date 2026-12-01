@@ -1,12 +1,13 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2.2",
-  "releaseNotes": "- Install Android SDK tools explicitly in release CI\n- Use a new standalone APK release signature\n- Release 1.2.2: integrate in-app updates and prepare signing rotation\n- fix(ui,docs): 修复 CagedFretboardCanvas 作用域编译报错并刷新 UI 预览图与 UI_SCREENS.md\n- feat(ui,chord,domain,tuner,vocal,metronome,docs): 优化全模块UI交互手势与热区，和弦字典升级无弹窗内嵌展台与按选调级数分类\n- fix(audio,vocal): 补全停采滤波器与底噪基线复位、消除会话轨迹冗余拷贝\n- fix(update,audio,tuner,vocal,chord): 修复协程取消吞没、波形跨线程共享及练声/CAGED边界状态问题\n- perf(audio,onnx,vocal,chord,room,build): 全面落地并发零GC优化、状态机/乐理修正、Room v2瘦身及R8安全构建\n- feat(ui,audio,tuner,vocal,metronome,chord,docs): 深度优化全模块视觉效果、暗色对比度与横竖屏自适应布局\n- docs(ui): 补齐16张二级弹窗与全部主页面最新Compose Preview截图并同步UI_SCREENS文档\n- feat(release,architecture,ui,docs): 发布0.0.2.beta并重构模块拆分、横竖屏与二级弹窗适配\n- feat(vocal,tuner,dsp,docs): 重构人声音域与每日练声及降噪管线、优化调音器瞬态遮蔽、刷新预览并对齐清理项目文档\n- feat(chord,caged,vocal,ui): 补全小调体系与右手弹法及多指法、修正CAGED/变调夹乐理算法并升级UI主题架构\n- feat(ui): 优化调音器、节拍器与声乐模块UI视觉层级并收敛文件行数至450行内\n- refactor(architecture): 补全节拍器仓储、纯化ViewModel与DI容器、拆分解耦唱盘渲染与波形合成\n- refactor(architecture): 引入状态机、责任链管线、领域滤波下沉与配置仓储模式\n\n本版启用新的签名。已安装旧版的用户须先卸载旧版再安装，卸载可能清除本地收藏与音域档案。支持 Android 8.0 及以上的 ARM64 设备。",
+  "versionCode": 6,
+  "reinstallBeforeVersionCode": 5,
+  "versionName": "1.2.3",
+  "releaseNotes": "从旧签名版本（版本代码低于 5）升级时，需要先卸载旧版再安装。卸载可能清除本地收藏与音域档案。\n\n- 发布 1.2.3，优化练琴布局、权限和更新流程",
   "publishedAt": "2026-12-01",
-  "apkUrl": "https://github.com/li-songbai/guitar-home-releases/releases/download/v1.2.2/guitar-home-v1.2.2-arm64-release.apk",
+  "apkUrl": "https://github.com/li-songbai/guitar-home-releases/releases/download/v1.2.3/guitar-home-v1.2.3-arm64-release.apk",
   "mirrorUrls": [],
-  "releasePageUrl": "https://github.com/li-songbai/guitar-home-releases/releases/tag/v1.2.2",
-  "sha256": "300f17f82062e6cfc231e970d9b576b4c0bf52d528723c74f6b9450489df52fe",
-  "fileSizeBytes": 24964413,
+  "releasePageUrl": "https://github.com/li-songbai/guitar-home-releases/releases/tag/v1.2.3",
+  "sha256": "726f4b58cc57407b0dd6ec6fdb22a77888a307f8168f132bb95f9aedcf01669f",
+  "fileSizeBytes": 24980802,
   "forceUpdate": false
 }
